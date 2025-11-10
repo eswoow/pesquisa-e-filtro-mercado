@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atacado do Max</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body onload="onLoad()">
+    <header>
+        <h1 class="text-centered">Atacado do Max</h1>
+        <br>
+        <label for="pesquisa">Pesquisar</label>
+        <input type="text" name="pesquisa" id="pesquisa" oninput="searchProd()">
+        <br>
+        <div id="filtrar">
+            <button onclick="menuFiltrar()" id="right">Filtrar</button>
+            <br>
+            <div class="opcs-filtro" id="divFiltro">
+                <button class="especial" onclick="ordemAlterada()" id="ordem">Decrescente</button>
+                <br>
+                <button onclick="ordenarPreco()">Preço</button>
+                <br>
+                <button onclick="ordenarAlfa()">Ordem alfabetica</button>
+                <br>
+                <button class="especial" onclick="atualizarProdutos()">Atualizar</button>
+            </div>
+        </div>
+    </header>
+    <br>
+    <div class="produtos"></div>
+    <br>
+    </div>
+</body>
+</html>
